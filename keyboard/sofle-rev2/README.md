@@ -41,6 +41,9 @@ There is no `-`, `=`, `[`, `]` or `\` on either layer. Also, the left big thumb 
 ## HOW TO FLASH NEW KEYMAPS
 This is very essential- how to load the new keymaps to the sofle.
 
+> [!TIP]
+> Never done this before? Follow the full **[flashing guide](./FLASHING_GUIDE.md)**, with every step from the start. The below is the short version, for my own keyboard.
+
 > [!WARNING]
 > **Never plug or unplug the TRRS cable while the USB is connected.** It carries power, and can short the controller. Always remove the USB first.
 
