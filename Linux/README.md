@@ -27,6 +27,10 @@ What this does:
 2. installs Ansible through `apt`
 3. runs the main playbook against `localhost`
 
+## Debian 13 (Xfce)
+
+Debian is handled separately from the Ubuntu Ansible setup, with standalone scripts for a Mac-style Xfce desktop and a styled terminal. See [debian/README.md](debian/README.md) for what they do, and [debian/CUSTOMIZING.md](debian/CUSTOMIZING.md) for applying and changing them.
+
 ## Suggested Layout
 
 The Ansible files live under `Linux/ansible`.
@@ -34,6 +38,12 @@ The Ansible files live under `Linux/ansible`.
 ```text
 Linux/
 ├── README.md
+├── debian/
+│   ├── README.md
+│   ├── CUSTOMIZING.md
+│   ├── mac-style-xfce.sh
+│   ├── dock-style.sh
+│   └── terminal-style.sh
 └── ansible/
 	├── ansible.cfg
 	├── inventory/
